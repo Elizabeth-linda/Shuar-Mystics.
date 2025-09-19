@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shuar Mystics — Arte Ancestral</title>
+  <link rel="icon" href="img/craneo.png" type="image/PNG">
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- CSS externos -->
+  <link rel="stylesheet" href="estilos_generales.css">
+  <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header role="banner" class="site-header">
+    <div class="header-inner container">
+      <h1 class="site-title" id="site-title">Shuar Mystics</h1>
+      <nav role="navigation" aria-labelledby="site-title" class="main-nav">
+        <a href="#presentacion">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#misionvision">Misión &amp; Visión</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PRESENTACIÓN -->
+    <section id="presentacion" class="presentacion oscuro container" aria-labelledby="intro-title">
+      <article>
+        <h2 id="intro-title">El Misterio que Respeta la Tradición</h2>
+        <p>
+          Shuar Mystics presenta piezas y réplicas inspiradas en la cosmovisión Shuar.
+          Diseño de atmósfera oscura y respetuosa, cuidando contexto cultural y trazabilidad.
+        </p>
+      </article>
+      <aside class="hero-aside" aria-hidden="true">
+        <img src="img/principal.jpeg" alt="Representación artística en penumbra" />
+      </aside>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="productos container" aria-labelledby="productos-title">
+      <h2 id="productos-title">Nuestros Productos</h2>
+      <p class="subtle">Réplicas artesanales, amuletos y piezas de colección — todas con documentación cultural.</p>
+
+      <div class="grid-productos" role="list">
+        <article class="producto-card" role="listitem" data-product="Tsantsa Réplica">
+          <figure>
+            <img src="img/Réplica Tsantsa — Colección ceremonial.png" alt="Réplica de tsantsa en vitrina">
+          </figure>
+          <div class="producto-info">
+            <h3>Réplica Tsantsa</h3>
+            <p>Réplica artesanal con certificado de respeto cultural y ficha técnica.</p>
+            <div class="producto-actions">
+              <button class="btn-detalle" data-action="detalle">Ver detalle</button>
+              <button class="btn-contacto" data-action="interes">Consultar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem" data-product="Amuleto Espíritu">
+          <figure>
+            <img src="img/amuleto espiritu animal.jpg" alt="Amuleto tallado con motivos tribales">
+
+          </figure>
+          <div class="producto-info">
+            <h3>Amuleto Espíritu</h3>
+            <p>Pequeño talismán inspirado en símbolos Shuar (réplica, no original).</p>
+            <div class="producto-actions">
+              <button class="btn-detalle" data-action="detalle">Ver detalle</button>
+              <button class="btn-contacto" data-action="interes">Consultar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto-card" role="listitem" data-product="Máscara Ancestral">
+          <figure>
+            <img src="img/Máscara Ancestral — Edición limitada.png" alt="Máscara con motivos ancestrales">
+            
+          </figure>
+          <div class="producto-info">
+            <h3>Máscara Ancestral</h3>
+            <p>Edición limitada con acabados tradicionales y ficha de procedencia cultural.</p>
+            <div class="producto-actions">
+              <button class="btn-detalle" data-action="detalle">Ver detalle</button>
+              <button class="btn-contacto" data-action="interes">Consultar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MISIÓN & VISIÓN -->
+    <section id="misionvision" class="mision-vision container" aria-labelledby="mv-title">
+      <h2 id="mv-title">Misión &amp; Visión</h2>
+      <div class="mv-grid">
+        <article class="mv-card">
+          <h3>Misión</h3>
+          <p>Preservar y difundir el legado espiritual y artístico del pueblo Shuar mediante réplicas responsables.</p>
+        </article>
+        <article class="mv-card">
+          <h3>Visión</h3>
+          <p>Ser un referente internacional en difusión cultural, donde la estética del misterio conviva con la ética.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto oscuro container" aria-labelledby="contacto-title">
+      <h2 id="contacto-title">Contáctanos</h2>
+      <form id="formContacto" class="form-contact" novalidate>
+        <label for="nombre">Nombre completo
+          <input id="nombre" name="nombre" type="text" required minlength="10" maxlength="50" >
+          <span class="error" id="error-nombre"></span>
+        </label>
+
+        <label for="email">Correo electrónico
+          <input id="email" name="email" type="email" required>
+          <span class="error" id="error-email"></span>
+        </label>
+
+        <label for="mensaje">Mensaje
+          <textarea id="mensaje" name="mensaje" required minlength="50" maxlength="250" rows="5"></textarea>
+          <small class="char-count" id="charCount">0 / 250</small>
+          <span class="error" id="error-mensaje"></span>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" id="btnEnviar" class="btn-primary">Enviar</button>
+          <button type="button" id="btnLimpiar" class="btn-secondary">Limpiar</button>
+        </div>
+
+        <div id="mensajeEstado" class="form-status"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid container">
+      <div>
+        <h4>Shuar Mystics</h4>
+        <p>© 2025 Shuar Mystics — Arte Ancestral. Todos los derechos reservados.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: lespinozar3@unemi.edu.ec</p>
+        <p>Tel: +593 99 395 2930</p>
+      </div>
+      <div>
+        <h4>Software C1 - Integrantes</h4>
+        <ul>
+          <li>Espinoza Linda</li>
+          <li>Anthony Leon</li>
+          <li>Adrian Lema</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
